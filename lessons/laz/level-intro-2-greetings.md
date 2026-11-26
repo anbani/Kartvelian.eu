@@ -76,8 +76,8 @@ These words often differ depending on which side of the border you are on.
 
 | Mkhedruli | Latin | English | Context |
 | :--- | :--- | :--- | :--- |
-| **ჰო / ხო** | **Ho / Xo** | Yes | |
-| **ვარ** | **Var** | No | |
+| **ჰო / ხო** | **Ho / Xo** | Yes | — |
+| **ვარ** | **Var** | No | — |
 | **საღოლ** | **Sağol** | Thank you | Borrowed from Turkish |
 | **მადლობა** | **Madloba** | Thanks | Same word as Georgian |
 | **ბოდიში** | **Bodişi** | Sorry / Excuse me | Same word as Georgian |

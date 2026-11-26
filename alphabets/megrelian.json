@@ -91,7 +91,7 @@
     "letter": "ლ",
     "name": "Lasi",
     "word": "ლანდი",
-    "meaning": "Silhouette / Shadow",
+    "meaning": "Phantom / Shadow",
     "letterIpa": "/l/",
     "wordIpa": "/lɑndi/"
   },
@@ -203,7 +203,7 @@
     "letter": "ყ",
     "name": "Q'ari",
     "word": "ყებური",
-    "meaning": "Hearth",
+    "meaning": "Hearth (variant of კებური / ჸებური)",
     "letterIpa": "/qʼ/",
     "wordIpa": "/qʼɛburi/"
   },
@@ -283,7 +283,7 @@
     "letter": "ჰ",
     "name": "Hae",
     "word": "ჰამო",
-    "meaning": "Sweet / Melodious",
+    "meaning": "Sweet / Pleasant",
     "letterIpa": "/h/",
     "wordIpa": "/hɑmɔ/"
   }

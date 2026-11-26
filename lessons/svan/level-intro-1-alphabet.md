@@ -6,18 +6,20 @@ cefr: "–"
 module: 1
 pageSlug: "alphabet"
 title: "Svan Alphabet & Sounds"
-description: "The 33 standard Mkhedruli letters, four extra letters, and the Svan vowel marks."
+description: "The 37-letter Upper Bal Svan teaching repertoire (33 Georgian letters plus ჲ, ჳ, ჷ, ჴ) and the 9 vowel-diacritic reference forms."
 publishedAt: 2026-05-12
-updatedAt: 2026-10-17
+updatedAt: 2026-11-03
 ---
 
 Welcome to Svan (ლუშნუ ნინ, *Lushnu nin*)!
 
-Svan is the most distant member of the Kartvelian family: it was the first branch to split off, long before Georgian and Megrelian–Laz went their separate ways. It is spoken high in the Caucasus mountains of Upper and Lower Svaneti, and its dialects differ noticeably from valley to valley.
+Svan is the most divergent member of the Kartvelian family: it was the first branch to split off from Proto-Kartvelian, long before Georgian and Zan (Megrelian–Laz) separated. Spoken in the high valleys of Upper and Lower Svaneti, its four main dialects—**Upper Bal**, **Lower Bal**, **Lashkh**, and **Lentekh**—differ significantly in their vowel systems.
 
-**Which Svan this course teaches.** Every Svan word in these lessons follows one dialect, **Upper Bal**, mainly as spoken in **Ushguli**, exactly as recorded in the *Georgian–Megrelian–Laz–Svan–English Dictionary* (Kurdadze, Shonia, Tandilava, Nizharadze, Tbilisi 2015). If you hear a different form in Mestia or in Lower Svaneti, it is not necessarily wrong; it is another dialect.
+**Which Svan this course teaches:** Both the [Svan alphabet page](/svan/alphabet) and these lessons follow **Upper Bal (mainly the Ushguli subdialect)** as recorded in the *Georgian–Megrelian–Laz–Svan–English Dictionary* (Kurdadze, Shonia, Tandilava, Nizharadze, Tbilisi 2015, "GMLSE"), cross-checked against Varlam Topuria and Maksime Kaldani's *Svanuri leksiḳoni* (2000).
+*   **37 base letters + 9 vowel-diacritic reference cards:** On this site, the main Svan alphabet chart has **37 base letters**—the 33 modern Georgian Mkhedruli letters plus **ჲ, ჳ, ჷ, ჴ**—while the umlauted (`¨`) and long (`¯`) vowels are presented as **9 vowel-diacritic reference cards** rather than separate letters of the alphabetical order.
+*   **Why dialect scope matters:** Upper Bal has both **fronted (umlauted) vowels** (`ა̈, ო̈, უ̈`, and rare `ე̈`) and **contrastive vowel length** (`ა̄, ე̄, ი̄, ო̄, უ̄, ა̄̈`). By contrast, Lower Bal and Lentekh generally lack phonemic vowel length, while Lashkh has long vowels but lacks umlaut (Kevin Tuite, *Svan*, 1997, pp. 5–6).
 
-Svan is primarily a spoken language, but when it is written, it uses the **Mkhedruli** script with diacritics that mark its extra vowel[^2] sounds, plus a few additional letters.
+[Open the interactive Svan alphabet chart →](/svan/alphabet)
 
 ---
 
@@ -51,7 +53,7 @@ Here are the extensions you will meet most often in Upper Bal words.
 | **უ̈** | /y/ | 'u' in French **lune** | კ**უ̈**ლთხი (k'ültkhi) | High |
 
 ### Long Vowels (Macrons)
-Upper Bal keeps long and short vowels apart, and the dictionary marks every long one. Learn each word together with its length mark.
+Upper Bal (along with Lashkh) distinguishes long and short vowels, and GMLSE marks long vowels with a macron (`¯`). Occasionally the dictionary itself records a word both ways—for example, "thanks" appears as **მაჴჳა̈მ** (p. 63) and **მაჴჳა̄მ** (p. 139). Learn each word together with its attested spelling:
 | Letter | Sound | Svan Example | Meaning |
 |--------|-------|--------------|---------|
 | **ა̄** | Long 'ah' | მ**ა̄**რე (māre) | Man |
@@ -64,14 +66,16 @@ Upper Bal keeps long and short vowels apart, and the dictionary marks every long
 
 ## 3. Extra Letters
 
-Besides the 33 standard letters, the dictionary's Upper Bal spellings use four letters that standard Georgian does not use:
+Besides the 33 standard Georgian letters, our 37-letter Upper Bal chart includes four additional letters (`ჲ, ჳ, ჷ, ჴ`):
 
-*   **ჲ** (*y*, /j/): the 'y' of English *yes*. *Example:* **ჲა̈რ** (*yär*) — "who?"
-*   **ჳ** (*w*, /w/): the 'w' of English *wet*, often after a consonant. *Example:* **მაჴჳა̄მ** (*maqhwām*) — "thanks"
-*   **ჴ** (*qh*, /qʰ/): a *q* sound made far back in the throat, with a puff of air. *Example:* the same **მაჴჳა̄მ** (*maqhwām*).
-*   **ჷ** (*ə*, /ə/): a short, neutral vowel, like the 'a' in English *about*. *Example:* **კჷლ** (*k'əl*) — "key"
+*   **ჲ** (*y*, /j/ — Unicode *Hie*): the palatal glide ('y' in English *yes*). *Example:* **ჲეშდ** (*yeshd*, "ten") and **ჲა̈რ** (*yär*, "who?").
+*   **ჳ** (*w*, /w/ — Unicode *We*): the labiovelar glide ('w' in English *wet*), frequent both word-initially and after consonants. *Examples:* **ჳერბ** (*werb*, "eagle") and **მაჴჳა̄მ** (*maqhwām*, "thanks"). *Orthographic note:* GMLSE encodes `/w/` with **ჳ**, whereas Topuria & Kaldani (2000) and the TITUS Svan corpus often print **უ̂** (`u` with a circumflex/breve) for the same sound. Because native Svan `/w/` is written **ჳ**, ordinary **ვ** (`/v/`) appears on the Upper Bal chart only inside loanwords such as **ჰა̈დვილ** (*hädvil*, "easy", GMLSE p. 15).
+*   **ჷ** (*ə*, /ə/ — Unicode *Yn*): the central unrounded vowel (schwa, roughly the 'a' in *about*), one of Svan's core vowel qualities alongside `ა, ე, ი, ო, უ`. *Examples:* **ჷნსი** (*ənsi*, "fast") and **კჷლ** (*k'əl*, "key").
+*   **ჴ** (*qh*, /qʰ/ — Unicode *Qar*): the voiceless aspirated uvular stop, preserved from Proto-Kartvelian. *Examples:* **ჴა̈ნ** (*qhän*, "bull") and **მაჴჳა̄მ** (*maqhwām*, "thanks").
 
-The ejective[^1] consonants **კ, პ, ტ, წ, ჭ, ყ** work just as they do in Georgian, as in **კოჯ** (*k'oj*, "rock") and **ყო̄რ** (*q'ōr*, "door").
+**The uvular triad (`ჴ` vs. `ყ` vs. `ხ`) and why `ჸ` is absent:** Unlike modern Standard Georgian, Svan preserves the three-way back contrast between aspirated uvular **ჴ** (*qh*, `/qʰ/`), ejective[^1] uvular **ყ** (*q'*, `/qʼ/`), and fricative **ხ** (*kh*, `/x/`). Be careful not to confuse **ყო̄რ** (*q'ōr*, "door", with `ყ`) and **ქორ** (*kor*, "house", with `ქ`)—or to import Megrelian's glottal-stop letter **ჸ** (`/ʔ/`), which occurs **0 times** in GMLSE's Svan column and is not part of this 37-letter Upper Bal repertoire.
+
+*Note on IPA:* The IPA transcriptions on the Svan chart and in this lesson are broad editorial readings of the dictionary's orthography (`/æ, ø, y/` for `ა̈, ო̈, უ̈` and `/ː/` for macrons), not narrow acoustic recordings.
 
 ---
 
@@ -107,6 +111,13 @@ Try reading these basic words using your knowledge of Mkhedruli and the new Svan
 - Learn the word for good: **ხოჩა** (*khocha*).
 
 You have now seen the script of the mountains! In **Module 2: Greetings in Svan**, we will learn how to greet someone in Svan.
+
+## Sources and scope
+
+- **Kurdadze, R., Shonia, D., Tandilava, L., & Nizharadze, L. (2015).** *Georgian–Megrelian–Laz–Svan–English Dictionary* (GMLSE), Tbilisi: Petit — primary source for all 37 base-letter cards and 9 vowel-diacritic cards (Upper Bal, mainly Ushguli subdialect, introduction p. 11).
+- **Topuria, Varlam & Kaldani, Maksime (2000).** *სვანური ლექსიკონი [Svan Dictionary]*, Tbilisi: Kartuli Ena; online in the [TITUS Svan framework (J. Gippert)](https://titus.uni-frankfurt.de/texte/etcs/cauc/svan/svant.htm) — confirms the autonym **ლუშნუ ნინ** (*Lushnu nin*, p. 1110), **ჰამ** ("morning", p. 1998), **ჩა̄̈ჟ** ("horse", p. 1858), and the `უ̂` vs. `ჳ` convention for `/w/`.
+- **Tuite, Kevin (1997).** *Svan* (Languages of the World / Materials 139), Munich: Lincom Europa, pp. 5–10 — dialect distribution of vowel length (Upper Bal, Lashkh) and umlaut (Upper Bal, Lower Bal, Lentekh), syncope, and the uvular series.
+- **Shosted, Ryan K. & Chikovani, Vakhtang (2006).** [“Standard Georgian”](https://linguistics.berkeley.edu/PhonLab/documents/2006/shosted_chikovani_11-23.pdf), *JIPA* 36(2), p. 13 (citing Klimov 1998) — preservation of the `/qʰ, qʼ, x/` contrast in Svan.
 
 ---
 

@@ -13,7 +13,7 @@ updatedAt: 2026-10-13
 
 Welcome to Module 10! By now, you have learned how to talk about where things are (Postpositions), who is receiving an action (The Dative Case[^2]), and how present-tense verbs[^8] work. 
 
-Now, it is time to talk about who *owns* things. In English, we show possession by adding an apostrophe-s ("John**'s** car") or by using the word "of" ("The capital **of** Georgia"). 
+Now, it is time to talk about who *owns* things. In English, we show possession by adding an apostrophe-s ("John<strong>'s</strong> car") or by using the word "of" ("The capital **of** Georgia"). 
 
 Georgian does both of these jobs with one incredibly elegant tool: **The Genitive Case[^1]**. In this module, we will learn how to form it, use it to describe family relationships, and use it to combine nouns.
 

@@ -4,12 +4,12 @@ levels:
   icon: sprout
   title: Introduction to Svan
   cefr: –
-  focus: 'First steps in Svan: the alphabet (Mkhedruli plus the Svan-specific vowel letters), basic phrases, and
-    a short orientation to where Svan parts company with Georgian.'
+  focus: 'First steps in Svan: the Upper Bal alphabet (Mkhedruli plus ჲ, ჳ, ჷ, ჴ and the vowel marks), basic phrases,
+    and a short orientation to where Svan parts company with Georgian.'
   modules:
   - num: 1
     title: Svan Alphabet & Sounds
-    blurb: The 33 standard Mkhedruli letters, plus the Svan vowel extensions.
+    blurb: The 33 standard Mkhedruli letters, four extra letters (ჲ, ჳ, ჷ, ჴ), and the Svan vowel marks.
     slug: alphabet
   - num: 2
     title: Greetings in Svan

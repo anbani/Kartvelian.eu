@@ -8,27 +8,26 @@ pageSlug: "alphabet"
 title: "The Alphabet & Pronunciation"
 description: "Master the 33 letters of Mkhedruli, conquer ejectives and throat sounds, and learn how to read Georgian's famous consonant clusters."
 publishedAt: 2026-04-15
-updatedAt: 2026-10-14
+updatedAt: 2026-11-03
 ---
 
-Modern Georgian is written in **Mkhedruli** (მხედრული, *mkhedruli*, "knightly" or "secular"), a 33-letter alphabet that emerged in the 10th–11th century. It is one of three historical Georgian writing systems, all of which were inscribed on UNESCO's Intangible Cultural Heritage list in 2016.
+This lesson teaches **modern Standard Georgian** in **Mkhedruli** (მხედრული, *mkhedruli*), with **33 letters: five vowels and 28 consonants**. Mkhedruli has been in use since around the 11th century. UNESCO inscribed the **living culture of the three Georgian writing systems**—Asomtavruli, Nuskhuri and Mkhedruli—in 2016; that is recognition of a cultural practice, not a claim that the three alphabets have identical modern uses.
 
 Three things to know up front:
 
-- **100% Phonetic.** Each letter corresponds to exactly one sound. Once you learn the alphabet, you can read *any* Georgian word. There are no silent letters, no hidden sounds, and zero spelling exceptions.
-- **No Letter Case (Unicase).** Mkhedruli has no uppercase (capital) or lowercase letters. The letters look the same at the beginning of a sentence as they do in the middle.
-- **No Diphthongs.** If you see two vowels next to each other, you pronounce both of them clearly. *აეროპორტი* (*aerop'ort'i*, "airport") is `a-e-ro-p'or-t'i`.
+- **Regular spelling, not an exact recording.** Letters correspond closely to phonemes (contrastive sounds), but their pronunciation varies with neighbouring sounds, speaker and speaking style. The chart's IPA is a broad reading guide, not a transcription of every recording.
+- **Ordinary text does not capitalize sentence initials.** Mkhedruli is used throughout normal words and sentences. **Mtavruli** capitals are used for all-capital headings and emphasis: ქართული → ᲥᲐᲠᲗᲣᲚᲘ (*kartuli*). Unicode encodes the case pairs; this is not English-style initial capitalization.
+- **Read adjacent vowels separately.** For careful beginner reading, keep both vowels rather than importing English diphthongs: *აეროპორტი* (*aerop'ort'i*, "airport") begins `a-e-`.
 
-<figure>
-  <a href="/alphabet">Open the interactive alphabet chart →</a>
-  <figcaption>Tip: You can use your <kbd>Space</kbd> bar to replay the pronunciation audio for the active letter.</figcaption>
-</figure>
+**Notation:** italic Latin forms use the site's Georgian transliteration: `sh` = შ, `zh` = ჟ, `j` = ჯ, `kh` = ხ, `gh` = ღ; apostrophes mark ejectives, as in `k'` = კ. This is **not** the Laz Latin alphabet. IPA between slashes gives a broad sound value; an English comparison is only an approximation.
+
+[Open the interactive alphabet chart →](/georgian/alphabet)
 
 ---
 
 ## 1. The Vowels (The Easy Part)
 
-Georgian has five vowels. They are clean, crisp, and never change their sound, regardless of where they are in a word. 
+Georgian has five vowel phonemes. Keep them distinct; do not routinely replace an unstressed vowel with English schwa ("uh"). The IPA below follows the broad vowel values used by Shosted and Chikovani; other descriptions use /a e o/ for the same vowel categories written here /ɑ ɛ ɔ/. Actual vowel quality varies.
 
 | Letter | IPA | English approximation | Practice Word | Meaning |
 |--------|-----|-----------------------|---------------|---------|
@@ -38,7 +37,7 @@ Georgian has five vowels. They are clean, crisp, and never change their sound, r
 | `ო` (*o*) | /ɔ/ | th**ou**ght (RP) | ოთახი (*otakhi*) | *room* |
 | `უ` (*u*) | /u/ | f**oo**d | უხილავი (*ukhilavi*) | *invisible* |
 
-> **⚠️ The Golden Rule of Georgian Vowels:** Do not reduce them. In English, unstressed vowels become a lazy "uh" sound. In Georgian, *ბანანი* (*banani*, "banana") has two crisp /ɑ/ sounds and a clean /i/. Never say "buh-na-nuh."
+> **Practice:** In **ბანანი** (*banani*, "banana"), keep both written ა vowels and the final ი audible: `ba-na-ni`. English-style reduction is not a rule for reading Georgian.
 
 ---
 
@@ -66,19 +65,19 @@ Before learning the consonant[^1] sounds, you need to train your eyes. Georgian 
 
 ## 3. The Consonants (Familiar Sounds)
 
-These letters represent sounds that already exist in English. You only need to learn their new shapes:
+Several consonants have useful English approximations. They are not all identical to English sounds: notably, Georgian რ is a tap or trill, and ძ is a single affricate rather than a sequence crossing a word boundary.
 
 | Letter | Sound | Letter | Sound | Letter | Sound |
 |--------|-------|--------|-------|--------|-------|
 | `ბ` (*b*) | **b**oat | `ნ` (*n*) | **n**o | `მ` (*m*) | **m**e |
-| `გ` (*g*) | **g**o | `რ` (*r*) | rolled **r** | `ს` (*s*) | **s**ee |
+| `გ` (*g*) | **g**o | `რ` (*r*) | tapped / trilled **r** | `ს` (*s*) | **s**ee |
 | `დ` (*d*) | **d**o | `შ` (*sh*) | **sh**oe | `ჯ` (*j*) | **j**ump |
 | `ვ` (*v*) | **v**ine | `ჟ` (*zh*) | mea**s**ure | `ლ` (*l*) | **l**ake |
-| `ზ` (*z*) | **z**oo | `ძ` (*dz*) | a**ds** | | |
+| `ზ` (*z*) | **z**oo | `ძ` (*dz*) | a**ds**, joined as one affricate | `ჰ` (*h*) | **h**at |
 
 > **Pronunciation Notes:** 
-> `ვ` (*v*) is closer to English /v/ than /w/. **ვაშლი** (*vashli*, "apple") is "vashli," not "washli." 
-> `რ` (*r*) is a flapped or trilled /r/ like in Spanish or Italian; never use the retroflex American English "r."
+> `ვ` (*v*) has the broad value /v/, as in **ვაშლი** (*vashli*, "apple"), but may devoice to [f] near voiceless consonants. A broad spelling-to-IPA guide does not show every such change.
+> `რ` (*r*) is normally a brief tap or a trill, not the usual English approximant. A prolonged roll is not required.
 
 ---
 
@@ -89,7 +88,7 @@ Georgian distinguishes between two types of voiceless stops and affricates: Aspi
 1. **Voiceless Aspirated:** `ფ` (*p*), `თ` (*t*), `ქ` (*k*), `ც` (*ts*), `ჩ` (*ch*).
    * Produced with a strong puff of air.
 2. **Voiceless Ejective:** `პ` (*p'*), `ტ` (*t'*), `კ` (*k'*), `წ` (*ts'*), `ჭ` (*ch'*).
-   * Sharp, "popping" sounds made by closing the glottis, with **zero** breath from the lungs.
+   * Made by compressing air above a closed glottis and releasing the oral closure. A brief pop is a useful cue; do not force or strain your throat.
 
 **The Minimal Pairs:**
 | Aspirated (Puff of air) | Ejective (Sharp pop) |
@@ -100,9 +99,9 @@ Georgian distinguishes between two types of voiceless stops and affricates: Aspi
 | <mark>ც</mark>ელი (*tseli* — *scythe*) | <mark>წ</mark>ელი (*ts'eli* — *year / waist*) |
 | <mark>ჩ</mark>ირი (*chiri* — *dried fruit*) | <mark>ჭ</mark>ირი (*ch'iri* — *plague / trouble*) |
 
-> **The Paper Trick:** Hold a piece of paper an inch from your mouth. Say **ფური** (*puri*, "cow"). The paper should blow back violently. Now say **პური** (*p'uri*, "bread") by closing your throat and popping your lips. The paper should not move at all.
+> **The Paper Trick:** Hold a small piece of paper in front of your mouth and compare **ფური** (*puri*, "cow") with **პური** (*p'uri*, "bread"). The aspirated consonant should produce more airflow. This is a rough practice aid, not a test requiring the paper to stay perfectly still on an ejective; compare with a speaker's recording.
 
-There is one standalone ejective: `ყ` (*q'*). It has no aspirated partner. It is a sharp popping sound made at the very back of the throat, against the uvula. **ყვავილი** (*q'vavili*, "flower") and **ყავა** (*q'ava*, "coffee") are great practice words.
+There is also `ყ` (*q'*), conventionally transcribed /qʼ/, with no aspirated partner in the modern standard inventory. It is articulated farther back than კ (*k'*). Recorded realizations include an ejective uvular stop, fricated realizations and a glottal stop; these do not create extra Georgian letters. **ყვავილი** (*q'vavili*, "flower") and **ყავა** (*q'ava*, "coffee") are practice words. Do not replace written ყ with another Kartvelian language's ჸ merely because a pronunciation sounds glottal.
 
 ---
 
@@ -110,8 +109,8 @@ There is one standalone ejective: `ყ` (*q'*). It has no aspirated partner. It 
 
 Georgian has two fricatives articulated at the back of the mouth (velar/uvular). They look intimidating, but they are common in other European languages.
 
-*   `ღ` (*gh*) — A voiced velar/uvular fricative. Like the French "r" in *Paris*, or the Spanish "g" in *agua*. Practice: **ღ**ამე (*ghame*, "night"), **ღ**ვინო (*ghvino*, "wine").
-*   `ხ` (*kh*) — A voiceless velar fricative. Like the German "ch" in *Bach*, or the Spanish "j" in *jalapeño*. Practice: **ხ**ინკალი (*khink'ali*, "khinkali dumpling"), **ხ**ილი (*khili*, "fruit").
+*   `ღ` (*gh*) — Broadly /ɣ/, a voiced back fricative; some speakers have a more uvular realization. The French "r" or Spanish "g" in *agua* can be starting approximations, not exact equivalents. Practice: **ღ**ამე (*ghame*, "night"), **ღ**ვინო (*ghvino*, "wine").
+*   `ხ` (*kh*) — Broadly /x/, a voiceless back fricative, also described with uvular realizations. Compare German "ch" in *Bach*. Practice: **ხ**ინკალი (*khink'ali*, "khinkali dumpling"), **ხ**ილი (*khili*, "fruit").
 
 ---
 
@@ -131,15 +130,11 @@ As a beginner, you don't need to panic. The trick to pronouncing Georgian cluste
 
 ## 7. Word Stress[^5] (Where to put the emphasis)
 
-Georgian does not have heavy, dramatic stress like Russian or English. The stress is very weak and even, meaning you barely emphasize the stressed syllable[^4] and never reduce unstressed vowels.
+Georgian prominence is much less conspicuous than English or Russian stress, and it does not distinguish words through stress placement alone. Word stress and sentence intonation must also be distinguished.
 
-**The Two Simple Rules:**
-1. **2 to 3 Syllable Words:** Stress the **first** syllable.
-   * *მად-ლო-ბა* (*madloba*, "thank you") → `MAD-lo-ba`.
-   * *ბო-დი-ში* (*bodishi*, "sorry") → `BO-di-shi`.
-2. **4+ Syllable Words:** Stress the **antepenultimate** (third from the end) syllable.
-   * *გა-მარ-ჯო-ბა* (*gamarjoba*, "hello") → `ga-MAR-jo-ba`. 
-   * *სა-ქარ-თვე-ლო* (*sakartvelo*, "Georgia") → `sa-KAR-tve-lo`.
+Descriptions disagree about where stress falls. Borise and Zientarski's experimental study (2018) finds evidence for weak **initial** word stress and a separate phrase-level pitch target, not a universal rule that every word of four or more syllables takes antepenultimate stress.
+
+For beginner practice, listen to **მადლობა** (*madloba*, "thank you"), **ბოდიში** (*bodishi*, "sorry"), **გამარჯობა** (*gamarjoba*, "hello") and **საქართველო** (*sakartvelo*, "Georgia") in phrases. Keep the vowels distinct and imitate the speaker's rhythm; do not impose an exaggerated English-style beat or memorize `ga-MAR-jo-ba` as a mandatory stress pattern.
 
 ---
 
@@ -147,7 +142,7 @@ Georgian does not have heavy, dramatic stress like Russian or English. The stres
 
 The fastest way to confirm you can decode the alphabet is by reading loan words. 
 
-> *Notice that the English p, t, and k sounds map to Georgian's **ejective** series (`პ` *p'*, `ტ` *t'*, `კ` *k'*), not the aspirated ones. Notice also that consonant-stem nouns all end in `-ი` (*-i*), which is the standard Georgian nominative noun[^6] marker.*
+> These particular loanwords use the ejective letters `პ` (*p'*), `ტ` (*t'*) and `კ` (*k'*). That is a fact about their Georgian spelling, **not** a universal rule for converting every English p, t or k. The nouns in this table have the common nominative ending `-ი` (*-i*).
 
 | Georgian | Transliteration | English |
 |----------|-----------------|---------|
@@ -167,13 +162,22 @@ The fastest way to confirm you can decode the alphabet is by reading loan words.
 
 When all tasks are checked, move on to **Module 2: Greetings & Introductions**.
 
+## Sources and scope
+
+- Ryan K. Shosted and Vakhtang Chikovani, **“Standard Georgian”** (2006), [author manuscript](https://linguistics.berkeley.edu/PhonLab/documents/2006/shosted_chikovani_11-23.pdf), §§1–4: inventory, vowels, consonants, ყ variation and the difference between broad and recorded speech.
+- Lena Borise and Xavier Zientarski, **“Word Stress and Phrase Accent in Georgian”** (2018), [paper and abstract](https://www.isca-archive.org/tal_2018/borise18_tal.html): stress versus phrasal prominence.
+- Unicode, [Georgian character chart](https://www.unicode.org/charts/nameslist/n_10A0.html) and [Georgian Extended](https://www.unicode.org/charts/nameslist/n_1C90.html): Mkhedruli–Mtavruli case pairs.
+- UNESCO, [decision 11.COM 10.b.13](https://ich.unesco.org/en/Decisions/11.COM/10.b.13) (2016): living culture of the three writing systems.
+
+The 33-letter inventory is for modern Standard Georgian. Historical letters and additional letters used for Laz, Megrelian or Svan are not extra letters of this inventory.
+
 ---
 
 ### Grammar terms used in this lesson
 
 [^1]: **Consonant** (თანხმოვანი, *tankhmovani*) — A speech sound that is not a vowel.
 [^2]: **Aspirated** (ფშვინვიერი, *pshvinvieri*) — A consonant pronounced with a strong puff of air.
-[^3]: **Ejective** (მკვეთრი, *mk'vetri*) — A consonant pronounced with a simultaneous glottal stop and no puff of air.
+[^3]: **Ejective** (მკვეთრი, *mk'vetri*) — A consonant made with a closed glottis and compression of air above it, released at the oral constriction.
 [^4]: **Syllable** (მარცვალი, *martsvali*) — A unit of pronunciation having one vowel sound.
 [^5]: **Stress** (მახვილი, *makhvili*) — The emphasis placed on a particular syllable or word in speech.
 [^6]: **Noun** (არსებითი სახელი, *arsebiti sakheli*) — A word that represents a person, place, thing, or idea.

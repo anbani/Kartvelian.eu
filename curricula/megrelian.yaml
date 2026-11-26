@@ -9,7 +9,7 @@ levels:
   modules:
   - num: 1
     title: Megrelian Alphabet & Sounds
-    blurb: Standard Mkhedruli, plus the Megrelian-specific letters.
+    blurb: Standard Mkhedruli, plus three extra letters used in Megrelian (ჲ, ჷ, ჸ).
     slug: alphabet
   - num: 2
     title: Greetings in Megrelian

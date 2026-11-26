@@ -31,7 +31,7 @@ Almost all Georgian nouns end in a vowel[^9].
 |-------------|----------|-----------------|---------|
 | Ends in **-ი** (*-i*) | სახლ**ი** | *sakhl***i** | House / The house |
 | Ends in **-ი** (*-i*) | ძაღლ**ი** | *dzaghl***i** | Dog / The dog |
-| Ends in **-ა** (*-a*) | კატ**ა** | *k'at'***a** | Cat / The cat |
+| Ends in **-ა** (*-a*) | კატ**ა** | <em>k'at'</em><strong>a</strong> | Cat / The cat |
 | Ends in **-ე** (*-e*) | ხ**ე** | *kh***e** | Tree / The tree |
 | Ends in **-ო** (*-o*) | გოგ**ო** | *gog***o** | Girl / The girl |
 | Ends in **-უ** (*-u*) | ბ**უ** | *b***u** | Owl / The owl |
