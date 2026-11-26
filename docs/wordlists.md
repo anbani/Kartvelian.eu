@@ -1,10 +1,11 @@
 # Georgian word list (`wordlists/georgian.toon`)
 
-677 headwords. Feeds vocabulary cards, Wordle, Waffle, Crossword: one bad gloss shows in four places.
-`freq`, `level`: `null` when unknown.
+1,537 five-letter headwords: 677 hand-curated, 860 from the Anbani Lexicon (model-drafted meaning, level, clue and example,
+one review pass; machine-made, corrections welcome). Feeds vocabulary cards, Wordle, Waffle, Crossword: one bad gloss
+shows in four places. Daily answers: `category` `common` at level A1–B2. `freq`, `level`: `null` when unknown.
 
 ## Schema
-`{word|meaning_en|pos|category|difficulty|freq|level|example.ka|example.en}`
+`{word|meaning_en|pos|category|difficulty|freq|level|example.ka|example.en|clue}`
 
 ## Fields
 
@@ -14,11 +15,12 @@
 | `meaning_en` | English gloss; may include `(name)`, `(coin)`, etc. |
 | `pos` | Part of speech (noun, verb, adjective, ...) |
 | `category` | Wordle-relevance tag (see allowed values below) |
-| `difficulty` | Engine-internal bucket (1..5). Drives the slot picker in `the site's Wordle engine`; not surfaced in the UI. |
-| `freq` | `log10(1 + paradigm_count)`, 4dp. Compresses Zipfian counts to ~0–6. Cheat: `0`=unattested, `1`=rare, `3`=moderate, `5+`=very common. |
+| `difficulty` | Engine-internal bucket (1..5). Quintile of the answer tier by level, then frequency; drives the site's Wordle rungs. 5 for non-answers. Not surfaced in the UI. |
+| `freq` | `log10(1 + paradigm_count)`, 4dp (Lexicon corpus counts summed over the lemma's forms). Compresses Zipfian counts to ~0–6. Cheat: `0`=unattested, `1`=rare, `3`=moderate, `5+`=very common. |
 | `level` | CEFR-style level (A1–C2) |
 | `example.ka` | Example sentence in Georgian |
 | `example.en` | English translation of example |
+| `clue` | English crossword clue (≤ 60 characters, never contains the meaning word); empty when none |
 
 ## Allowed `category` values
 
@@ -50,16 +52,16 @@ This word list is stored as a TOON (Token-Oriented Object Notation) tabular arra
 ### Root header
 
 ```
-[677|]{word|meaning_en|pos|category|difficulty|freq|level|example.ka|example.en}:
+[1537|]{word|meaning_en|pos|category|difficulty|freq|level|example.ka|example.en|clue}:
 ```
 
-- `[677|]` — root array header. `677` is the row count `N`; the trailing `|` declares **pipe** as the active delimiter for this scope.
+- `[1537|]` — root array header. `1537` is the row count `N`; the trailing `|` declares **pipe** as the active delimiter for this scope.
 - `{word|meaning_en|...|example.en}` — field list, pipe-separated, in fixed column order. Field names use the same delimiter declared in the bracket. Dotted keys (`example.ka`, `example.en`) round-trip through the codegen into the nested `example: { ka, en }` shape the runtime expects.
 - The header line ends with `:`. Rows follow at depth +1 (2 spaces).
 
 ### Rows
 
-Each row is one line at depth +1: nine pipe-separated values in the order declared by the field list. Empty strings round-trip as empty tokens between two pipes.
+Each row is one line at depth +1: ten pipe-separated values in the order declared by the field list. Empty strings round-trip as empty tokens between two pipes.
 
 ### Quoting rules in this scope
 
@@ -77,15 +79,15 @@ Only `\\`, `\"`, `\n`, `\r`, `\t` are valid. Any other escape is an error.
 
 ### Strict-mode invariants
 
-- Every row MUST have exactly **9** values (matching the 9 fields).
-- The file MUST contain exactly **677** rows.
+- Every row MUST have exactly **10** values (matching the 10 fields).
+- The row count MUST equal `N` in the header.
 - Indentation MUST be a multiple of 2 spaces; tabs are forbidden in indentation.
 - No blank lines between rows.
 
 ### Minimal example
 
 ```
-[677|]{word|meaning_en|pos|category|difficulty|freq|level|example.ka|example.en}:
-  აბაზი|abazi (coin) / Abkhazian|noun|historical|5|1.8808|C2|აბაზი ძველი ფული იყო.|Abazi was an old coin.
-  აბაკი|abacus|noun|common|4|1.5315|C2|აბაკი ძველი დასაანგარიშებელი მოწყობილობაა.|An abacus is an old calculating device.
+[1537|]{word|meaning_en|pos|category|difficulty|freq|level|example.ka|example.en|clue}:
+  აბაზი|abazi (coin) / Abkhazian|noun|historical|5|1.8808|C2|აბაზი ძველი ფული იყო.|Abazi was an old coin.|""
+  აბანო|bathhouse|noun|common|1|3.1489|A2|ძველი აბანო ახლახან შეაკეთეს.|The old bathhouse was recently renovated.|Public place for washing and soaking
 ```
